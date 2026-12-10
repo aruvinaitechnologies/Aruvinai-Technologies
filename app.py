@@ -15,10 +15,9 @@ def health():
 def home():
     return FileResponse(BASE_DIR / "templates" / "index.html")
 
-@app.get("/googlef644425f8a684ee4.html")
-def google_verification():
-    file_path = BASE_DIR / "googlef644425f8a684ee4.html"
-    return FileResponse(file_path)
+@app.get("/google50bf6432607bb017.html")
+def google_verification_new():
+    return FileResponse(BASE_DIR / "google50bf6432607bb017.html")
 
 @app.get("/sitemap.xml")
 def sitemap():
